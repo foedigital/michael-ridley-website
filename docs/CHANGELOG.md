@@ -19,6 +19,46 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## [2025-12-19] - Session: Phase 3 Homepage
+
+**Session Focus:** Homepage with Hero, Tour Preview, Podcast Preview, Newsletter
+
+### Added
+- `src/components/Hero.tsx` - Full viewport hero section:
+  - Background image with dark overlay
+  - Name and tagline
+  - Two CTA buttons (See Me Live, Listen to Podcast)
+  - Scroll indicator animation
+- `src/components/TourPreview.tsx` - Tour dates preview:
+  - Shows 3 upcoming dates from JSON data
+  - Venue, city, date formatting
+  - Ticket buttons with sold-out state
+  - "View All Dates" link
+- `src/components/PodcastPreview.tsx` - Podcast section:
+  - Show artwork image
+  - Description text
+  - Platform links (Spotify, Apple Podcasts, YouTube)
+  - "All Podcasts" button
+- `src/components/Newsletter.tsx` - Newsletter signup:
+  - Email input with validation
+  - Loading and success states
+  - Error messages
+  - "Join the Swamp" Frogman branding
+- Copied 10 client images to `public/images/`
+
+### Changed
+- Updated `src/app/page.tsx` to use new homepage components
+
+### Technical Decisions Made
+- **Next.js Image component:** Used for optimized image loading
+- **Client components for interactivity:** Newsletter uses "use client" for form state
+- **JSON data for tour dates:** Easy to update without code changes
+
+### Notes for Next Session
+- Begin Phase 4: Tour Page with full tour dates list
+
+---
+
 ## [2025-12-19] - Session: Phase 2 Layout Components
 
 **Session Focus:** Header and Footer components

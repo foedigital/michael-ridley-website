@@ -1,7 +1,7 @@
 # Project State
 
-> **Last Updated:** 2025-12-19 20:45
-> **Updated By:** AI Session - Phase 2 Complete
+> **Last Updated:** 2025-12-19 21:00
+> **Updated By:** AI Session - Phase 3 Complete
 
 ---
 
@@ -9,7 +9,7 @@
 
 **Overall Health:** :green_circle: Healthy
 
-Phase 2 (Layout Components) is COMPLETE. All tests pass.
+Phase 3 (Homepage) is COMPLETE. All tests pass.
 
 ---
 
@@ -17,20 +17,16 @@ Phase 2 (Layout Components) is COMPLETE. All tests pass.
 
 - Next.js 14 project with TypeScript and Tailwind CSS
 - Brand colors configured (green #1B5E20, gold #FFD700)
-- Full SEO metadata in layout.tsx
+- Full SEO metadata
 - All 5 routes load correctly (200 OK)
-- **Header component** with:
-  - Logo/site name
-  - Desktop navigation (Tour, Podcasts, About, Contact)
-  - "Get Tickets" CTA button
-  - Mobile hamburger menu with toggle
-  - Fixed position with backdrop blur
-- **Footer component** with:
-  - Brand name and tagline
-  - Quick navigation links
-  - Social media icons (Instagram, YouTube)
-  - Booking email
-  - Copyright notice
+- **Header** with responsive navigation and mobile menu
+- **Footer** with social links and copyright
+- **Homepage** with:
+  - Hero section (full viewport, background image, CTAs)
+  - Tour dates preview (3 upcoming shows from JSON)
+  - Podcast preview section with platform links
+  - Newsletter signup with form validation
+- Client images copied to public/images
 - Build and lint pass
 
 ---
@@ -39,7 +35,7 @@ Phase 2 (Layout Components) is COMPLETE. All tests pass.
 
 | Task | Status | Blockers | Notes |
 |------|--------|----------|-------|
-| None | - | - | Waiting for Phase 3 |
+| None | - | - | Waiting for Phase 4 |
 
 ---
 
@@ -61,9 +57,9 @@ Phase 2 (Layout Components) is COMPLETE. All tests pass.
 
 ## Next Up (Priority Order)
 
-1. **Phase 3: Homepage** - Hero section, tour preview, podcast section, newsletter
-2. **Phase 4: Tour Page** - Full tour dates list, ticket buttons
-3. **Phase 5: Podcasts Page** - Radio Ridley Radio and Banana Phone sections
+1. **Phase 4: Tour Page** - Full tour dates list, ticket buttons, empty state
+2. **Phase 5: Podcasts Page** - Radio Ridley Radio and Banana Phone sections
+3. **Phase 6: About Page** - Bio, headshot, credits
 
 ---
 
@@ -73,22 +69,23 @@ Phase 2 (Layout Components) is COMPLETE. All tests pass.
 
 ---
 
-## Phase 2 Test Results
+## Phase 3 Test Results
 
 ```
 Test Checklist:
-[x] Header displays on all pages
-[x] Footer displays on all pages
-[x] Logo/site name visible in header
-[x] All nav links visible on desktop (Tour, Podcasts, About, Contact)
-[x] CTA button visible in header ("Get Tickets")
-[x] Mobile: Hamburger menu icon implemented
-[x] Mobile: Menu toggle functionality
-[x] Mobile: All nav links in mobile menu
-[x] Mobile: Links close menu on click
-[x] Footer shows social icons (Instagram, YouTube)
-[x] Footer shows copyright text
-[x] Nav links navigate to correct pages
+[x] Hero displays full viewport height
+[x] Hero background image loads (1.png)
+[x] Hero text is readable (dark overlay)
+[x] "See Me Live" button links to /tour
+[x] "Listen to Radio Ridley Radio" button links to /podcasts
+[x] Tour dates section shows sample dates (Vulcan Gas Company, etc.)
+[x] "View All Dates" links to /tour
+[x] Podcast section displays show info
+[x] Platform buttons (Spotify, Apple, YouTube) visible
+[x] Newsletter form has email input and submit button
+[x] Newsletter form shows validation on empty submit
+[x] All sections stack properly on mobile
+[x] Images optimized (Next.js Image component)
 [x] npm run build passes
 [x] npm run lint passes
 ```
@@ -98,12 +95,11 @@ Test Checklist:
 ## Session Notes
 
 ### Latest Session: 2025-12-19
-- Completed Phase 2: Layout Components
-- Created Header.tsx with responsive navigation
-- Created Footer.tsx with social links
-- Added components to layout.tsx
+- Completed Phase 3: Homepage
+- Created Hero, TourPreview, PodcastPreview, Newsletter components
+- Copied 10 client images to public/images
 - All tests pass
-- Ready for Phase 3: Homepage
+- Ready for Phase 4: Tour Page
 
 ---
 
