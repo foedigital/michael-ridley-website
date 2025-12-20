@@ -19,6 +19,39 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## [2025-12-19] - Session: Phase 2 Layout Components
+
+**Session Focus:** Header and Footer components
+
+### Added
+- `src/components/Header.tsx` - Responsive header component:
+  - Fixed position with backdrop blur
+  - Logo/site name linking to home
+  - Desktop navigation links (Tour, Podcasts, About, Contact)
+  - "Get Tickets" CTA button with gold accent
+  - Mobile hamburger menu with toggle
+  - Menu closes on link click
+- `src/components/Footer.tsx` - Footer component:
+  - Brand name and tagline
+  - Quick navigation links
+  - Social media icons (Instagram, YouTube)
+  - Booking email link
+  - Dynamic copyright year
+
+### Changed
+- Updated `layout.tsx` to include Header and Footer
+- Added `pt-16` wrapper for content to account for fixed header
+
+### Technical Decisions Made
+- **Client component for Header:** Used "use client" directive for mobile menu state
+- **SVG icons inline:** Embedded social icons directly instead of external library for simplicity
+- **Fixed header:** Provides consistent navigation across pages
+
+### Notes for Next Session
+- Begin Phase 3: Homepage with Hero, tour preview, podcast section, newsletter
+
+---
+
 ## [2025-12-19] - Session: Phase 1 Project Scaffold
 
 **Session Focus:** Initial project setup and scaffold

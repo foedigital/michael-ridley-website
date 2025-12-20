@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Inter, Bebas_Neue } from "next/font/google";
 import "./globals.css";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -59,7 +61,9 @@ export default function RootLayout({
       <body
         className={`${inter.variable} ${bebasNeue.variable} font-sans antialiased`}
       >
-        {children}
+        <Header />
+        <div className="pt-16">{children}</div>
+        <Footer />
       </body>
     </html>
   );
