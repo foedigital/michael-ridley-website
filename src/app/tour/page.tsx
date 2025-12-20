@@ -1,5 +1,6 @@
 import { Metadata } from "next";
-import Link from "next/link";
+import TourDates from "@/components/TourDates";
+import RequestShow from "@/components/RequestShow";
 
 export const metadata: Metadata = {
   title: "Tour Dates",
@@ -9,20 +10,28 @@ export const metadata: Metadata = {
 
 export default function TourPage() {
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center p-8">
-      <h1 className="text-4xl font-bold mb-4" style={{ color: 'var(--color-primary)' }}>
-        UPCOMING SHOWS
-      </h1>
-      <p className="text-xl text-gray-600 mb-8">
-        Catch Michael Ridley live! Check below for upcoming dates.
-      </p>
-      <Link
-        href="/"
-        className="px-6 py-3 border-2 rounded"
-        style={{ borderColor: 'var(--color-primary)', color: 'var(--color-primary)' }}
-      >
-        Back to Home
-      </Link>
+    <main className="py-16 md:py-24">
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        {/* Header */}
+        <div className="text-center mb-12">
+          <h1
+            className="text-4xl md:text-5xl font-bold mb-4"
+            style={{ color: "var(--color-primary)" }}
+          >
+            UPCOMING SHOWS
+          </h1>
+          <p className="text-gray-600 text-lg">
+            Catch Michael Ridley live! Check below for upcoming dates and get
+            your tickets before they&apos;re gone.
+          </p>
+        </div>
+
+        {/* Tour Dates List */}
+        <TourDates />
+
+        {/* Request a Show Section */}
+        <RequestShow />
+      </div>
     </main>
   );
 }
