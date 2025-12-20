@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+:root {
+  /* Primary Colors - Frogman Green Theme */
+  --color-primary: #1B5E20;
+  --color-primary-light: #4CAF50;
+  --color-primary-dark: #0D3B0F;
+
+  /* Secondary Colors */
+  --color-secondary: #1a1a1a;
+  --color-secondary-light: #333333;
+
+  /* Accent Colors */
+  --color-accent: #FFD700;
+  --color-accent-alt: #FF6B35;
+
+  /* Neutrals */
+  --background: #ffffff;
+  --background-alt: #f5f5f5;
+  --background-dark: #121212;
+  --foreground: #1a1a1a;
+  --foreground-light: #666666;
+  --foreground-on-dark: #ffffff;
+
+  /* Font Sizes */
+  --font-size-hero: 4rem;
+  --font-size-h1: 3rem;
+  --font-size-h2: 2.25rem;
+  --font-size-h3: 1.5rem;
+  --font-size-body: 1rem;
+  --font-size-small: 0.875rem;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--color-primary);
+  --color-primary-light: var(--color-primary-light);
+  --color-primary-dark: var(--color-primary-dark);
+  --color-accent: var(--color-accent);
+  --color-accent-alt: var(--color-accent-alt);
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-bebas-neue);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), Arial, Helvetica, sans-serif;
+}
+
+/* Utility classes for brand colors */
+.text-primary {
+  color: var(--color-primary);
+}
+
+.bg-primary {
+  background-color: var(--color-primary);
+}
+
+.text-accent {
+  color: var(--color-accent);
+}
+
+.bg-accent {
+  background-color: var(--color-accent);
+}

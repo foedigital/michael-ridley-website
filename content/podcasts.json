@@ -1,0 +1,33 @@
+{
+  "podcasts": [
+    {
+      "id": "radio-ridley-radio",
+      "title": "Radio Ridley Radio",
+      "description": "Michael Ridley's weekly podcast featuring comedy, conversations, and chaos. New episodes every Wednesday.",
+      "schedule": "Every Wednesday",
+      "artwork": "/images/radio-ridley-radio.jpg",
+      "links": {
+        "spotify": "https://open.spotify.com/show/radioridleyradio",
+        "apple": "https://podcasts.apple.com/podcast/radio-ridley-radio",
+        "youtube": "https://youtube.com/@MichaelRidleyComedy"
+      }
+    },
+    {
+      "id": "banana-phone",
+      "title": "Banana Phone",
+      "description": "Sunday vibes with Michael Ridley. Relaxed conversations and good times.",
+      "schedule": "Sundays",
+      "artwork": "/images/banana-phone.jpg",
+      "links": {
+        "spotify": "https://open.spotify.com/show/bananaphone",
+        "apple": "https://podcasts.apple.com/podcast/banana-phone",
+        "youtube": "https://youtube.com/@MichaelRidleyComedy"
+      }
+    }
+  ],
+  "patreon": {
+    "url": "https://patreon.com/michaelridley",
+    "headline": "Want More?",
+    "description": "Get bonus episodes, behind-the-scenes content, and exclusive access on Patreon."
+  }
+}
