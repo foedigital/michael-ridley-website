@@ -19,10 +19,7 @@ export default function ContactForm() {
     }
 
     setStatus("loading");
-
-    // Simulate API call
     await new Promise((resolve) => setTimeout(resolve, 1500));
-
     setStatus("success");
     setFormData({ name: "", email: "", subject: "general", message: "" });
   };
@@ -38,10 +35,9 @@ export default function ContactForm() {
 
   if (status === "success") {
     return (
-      <div className="bg-green-50 border border-green-200 rounded-lg p-8 text-center">
+      <div className="rounded-xl p-8 text-center animate-scale-in" style={{ backgroundColor: "var(--color-primary)" }}>
         <svg
-          className="w-12 h-12 mx-auto mb-4"
-          style={{ color: "var(--color-primary)" }}
+          className="w-16 h-16 mx-auto mb-4 text-black"
           fill="none"
           stroke="currentColor"
           viewBox="0 0 24 24"
@@ -53,19 +49,15 @@ export default function ContactForm() {
             d="M5 13l4 4L19 7"
           />
         </svg>
-        <h3
-          className="text-xl font-bold mb-2"
-          style={{ color: "var(--color-primary)" }}
-        >
+        <h3 className="text-2xl font-bold text-black mb-2">
           Message Sent!
         </h3>
-        <p className="text-gray-600 mb-4">
+        <p className="text-black/70 mb-6">
           Thanks for reaching out. I&apos;ll get back to you as soon as possible.
         </p>
         <button
           onClick={() => setStatus("idle")}
-          className="text-sm font-medium underline"
-          style={{ color: "var(--color-primary)" }}
+          className="px-6 py-3 bg-black text-white font-bold rounded-full hover:scale-105 transition-all"
         >
           Send another message
         </button>
@@ -78,7 +70,7 @@ export default function ContactForm() {
       <div className="grid sm:grid-cols-2 gap-4">
         {/* Name */}
         <div>
-          <label htmlFor="name" className="block text-sm font-medium text-gray-700 mb-1">
+          <label htmlFor="name" className="block text-sm font-medium text-gray-300 mb-2">
             Name *
           </label>
           <input
@@ -89,14 +81,13 @@ export default function ContactForm() {
             onChange={handleChange}
             required
             disabled={status === "loading"}
-            className="w-full px-4 py-3 border border-gray-300 rounded focus:outline-none focus:ring-2 disabled:opacity-70"
-            style={{ "--tw-ring-color": "var(--color-primary)" } as React.CSSProperties}
+            className="w-full px-5 py-4 bg-gray-800 border border-gray-700 rounded-xl text-white placeholder-gray-500 focus:outline-none focus:border-[var(--color-primary)] transition-colors disabled:opacity-70"
           />
         </div>
 
         {/* Email */}
         <div>
-          <label htmlFor="email" className="block text-sm font-medium text-gray-700 mb-1">
+          <label htmlFor="email" className="block text-sm font-medium text-gray-300 mb-2">
             Email *
           </label>
           <input
@@ -107,15 +98,14 @@ export default function ContactForm() {
             onChange={handleChange}
             required
             disabled={status === "loading"}
-            className="w-full px-4 py-3 border border-gray-300 rounded focus:outline-none focus:ring-2 disabled:opacity-70"
-            style={{ "--tw-ring-color": "var(--color-primary)" } as React.CSSProperties}
+            className="w-full px-5 py-4 bg-gray-800 border border-gray-700 rounded-xl text-white placeholder-gray-500 focus:outline-none focus:border-[var(--color-primary)] transition-colors disabled:opacity-70"
           />
         </div>
       </div>
 
       {/* Subject */}
       <div>
-        <label htmlFor="subject" className="block text-sm font-medium text-gray-700 mb-1">
+        <label htmlFor="subject" className="block text-sm font-medium text-gray-300 mb-2">
           Subject
         </label>
         <select
@@ -124,8 +114,7 @@ export default function ContactForm() {
           value={formData.subject}
           onChange={handleChange}
           disabled={status === "loading"}
-          className="w-full px-4 py-3 border border-gray-300 rounded focus:outline-none focus:ring-2 disabled:opacity-70 bg-white"
-          style={{ "--tw-ring-color": "var(--color-primary)" } as React.CSSProperties}
+          className="w-full px-5 py-4 bg-gray-800 border border-gray-700 rounded-xl text-white focus:outline-none focus:border-[var(--color-primary)] transition-colors disabled:opacity-70"
         >
           <option value="booking">Booking Inquiry</option>
           <option value="podcast">Podcast Guest Request</option>
@@ -136,7 +125,7 @@ export default function ContactForm() {
 
       {/* Message */}
       <div>
-        <label htmlFor="message" className="block text-sm font-medium text-gray-700 mb-1">
+        <label htmlFor="message" className="block text-sm font-medium text-gray-300 mb-2">
           Message *
         </label>
         <textarea
@@ -147,8 +136,7 @@ export default function ContactForm() {
           required
           rows={5}
           disabled={status === "loading"}
-          className="w-full px-4 py-3 border border-gray-300 rounded focus:outline-none focus:ring-2 disabled:opacity-70 resize-none"
-          style={{ "--tw-ring-color": "var(--color-primary)" } as React.CSSProperties}
+          className="w-full px-5 py-4 bg-gray-800 border border-gray-700 rounded-xl text-white placeholder-gray-500 focus:outline-none focus:border-[var(--color-primary)] transition-colors disabled:opacity-70 resize-none"
         />
       </div>
 
@@ -156,7 +144,7 @@ export default function ContactForm() {
       <button
         type="submit"
         disabled={status === "loading"}
-        className="w-full sm:w-auto px-8 py-3 font-bold text-white rounded transition-transform hover:scale-105 disabled:opacity-70"
+        className="w-full sm:w-auto px-10 py-4 font-bold text-black rounded-full transition-all hover:scale-105 disabled:opacity-70 btn-shine"
         style={{ backgroundColor: "var(--color-primary)" }}
       >
         {status === "loading" ? "Sending..." : "Send Message"}

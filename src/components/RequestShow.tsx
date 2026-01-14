@@ -15,33 +15,26 @@ export default function RequestShow() {
     }
 
     setStatus("loading");
-
-    // Simulate API call
     await new Promise((resolve) => setTimeout(resolve, 1000));
-
     setStatus("success");
     setCity("");
     setEmail("");
   };
 
   return (
-    <section className="mt-16 p-8 bg-gray-50 rounded-lg">
+    <section className="mt-16 p-8 md:p-12 rounded-2xl bg-gray-900/50 border border-gray-800">
       <div className="max-w-2xl mx-auto text-center">
-        <h3
-          className="text-2xl font-bold mb-2"
-          style={{ color: "var(--color-primary)" }}
-        >
+        <h3 className="text-2xl md:text-3xl font-bold text-white mb-2">
           Want Me in Your City?
         </h3>
-        <p className="text-gray-600 mb-6">
+        <p className="text-gray-400 mb-8">
           Don&apos;t see a show near you? Let me know where you want me to perform!
         </p>
 
         {status === "success" ? (
-          <div className="bg-green-50 border border-green-200 rounded-lg p-6">
+          <div className="rounded-xl p-8 animate-scale-in" style={{ backgroundColor: "var(--color-primary)" }}>
             <svg
-              className="w-10 h-10 mx-auto mb-3"
-              style={{ color: "var(--color-primary)" }}
+              className="w-12 h-12 mx-auto mb-4 text-black"
               fill="none"
               stroke="currentColor"
               viewBox="0 0 24 24"
@@ -53,10 +46,10 @@ export default function RequestShow() {
                 d="M5 13l4 4L19 7"
               />
             </svg>
-            <p className="font-semibold" style={{ color: "var(--color-primary)" }}>
+            <p className="font-bold text-black text-xl">
               Request submitted!
             </p>
-            <p className="text-gray-600 text-sm mt-1">
+            <p className="text-black/70 mt-2">
               Thanks for letting me know. I&apos;ll try to make it happen!
             </p>
           </div>
@@ -69,12 +62,7 @@ export default function RequestShow() {
                 onChange={(e) => setCity(e.target.value)}
                 placeholder="City, State"
                 required
-                className="flex-1 px-4 py-3 border border-gray-300 rounded focus:outline-none focus:ring-2"
-                style={
-                  {
-                    "--tw-ring-color": "var(--color-primary)",
-                  } as React.CSSProperties
-                }
+                className="flex-1 px-5 py-4 bg-gray-800 border border-gray-700 rounded-xl text-white placeholder-gray-500 focus:outline-none focus:border-[var(--color-primary)] transition-colors"
                 disabled={status === "loading"}
               />
               <input
@@ -82,19 +70,14 @@ export default function RequestShow() {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="Email (optional)"
-                className="flex-1 px-4 py-3 border border-gray-300 rounded focus:outline-none focus:ring-2"
-                style={
-                  {
-                    "--tw-ring-color": "var(--color-primary)",
-                  } as React.CSSProperties
-                }
+                className="flex-1 px-5 py-4 bg-gray-800 border border-gray-700 rounded-xl text-white placeholder-gray-500 focus:outline-none focus:border-[var(--color-primary)] transition-colors"
                 disabled={status === "loading"}
               />
             </div>
             <button
               type="submit"
               disabled={status === "loading"}
-              className="px-8 py-3 font-bold text-white rounded transition-transform hover:scale-105 disabled:opacity-70"
+              className="px-10 py-4 font-bold text-black rounded-full transition-all hover:scale-105 disabled:opacity-70 btn-shine"
               style={{ backgroundColor: "var(--color-primary)" }}
             >
               {status === "loading" ? "Submitting..." : "Request a Show"}

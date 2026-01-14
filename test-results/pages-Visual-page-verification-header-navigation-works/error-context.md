@@ -1,0 +1,300 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - navigation [ref=e3]:
+      - generic [ref=e4]:
+        - link "Ridley Radio MICHAEL RIDLEY" [ref=e5] [cursor=pointer]:
+          - /url: /
+          - img "Ridley Radio" [ref=e7]
+          - generic [ref=e8]: MICHAEL RIDLEY
+        - generic [ref=e9]:
+          - link "Stand-Up" [ref=e10] [cursor=pointer]:
+            - /url: /standup
+            - text: Stand-Up
+          - link "Podcasts" [ref=e11] [cursor=pointer]:
+            - /url: /podcasts
+            - text: Podcasts
+          - link "Tour" [ref=e12] [cursor=pointer]:
+            - /url: /tour
+            - text: Tour
+          - link "About" [ref=e13] [cursor=pointer]:
+            - /url: /about
+            - text: About
+          - link "Contact" [ref=e14] [cursor=pointer]:
+            - /url: /contact
+            - text: Contact
+          - link "Get Tickets" [ref=e15] [cursor=pointer]:
+            - /url: /tour
+  - main [ref=e17]:
+    - generic [ref=e18]:
+      - img "Michael Ridley performing on stage" [ref=e20]
+      - generic [ref=e26]:
+        - generic [ref=e27]:
+          - img "Ridley Radio" [ref=e29]
+          - generic [ref=e30]: Austin, Texas
+        - heading "MICHAEL RIDLEY" [level=1] [ref=e31]:
+          - text: MICHAEL
+          - text: RIDLEY
+        - paragraph [ref=e32]: Stand-Up Comedian | Podcaster | Voice Impressionist
+        - generic [ref=e33]:
+          - generic [ref=e34]:
+            - img "Radio Ridley Radio" [ref=e36]
+            - generic [ref=e37]: Wednesdays
+          - generic [ref=e38]:
+            - img "Banana Phone" [ref=e40]
+            - generic [ref=e41]: Sundays
+        - generic [ref=e42]:
+          - link "See Me Live" [ref=e43] [cursor=pointer]:
+            - /url: /tour
+            - generic [ref=e44]:
+              - text: See Me Live
+              - img [ref=e45]
+          - link "Watch Clips" [ref=e47] [cursor=pointer]:
+            - /url: /standup
+      - generic [ref=e49]:
+        - generic [ref=e50]: Scroll
+        - img [ref=e51]
+    - generic [ref=e56]:
+      - generic [ref=e57]:
+        - generic [ref=e58]: Watch Now
+        - heading "STAND-UP COMEDY" [level=2] [ref=e59]
+        - paragraph [ref=e60]: Razor-sharp voice impressions and high-energy comedy. Watch clips from shows across Texas and beyond.
+      - generic [ref=e62]:
+        - iframe [ref=e67]:
+          - generic "YouTube Video Player" [ref=f1e3]:
+            - generic [ref=f1e5]:
+              - link "Photo image of Michael Ridley" [ref=f1e8] [cursor=pointer]:
+                - /url: https://www.youtube.com/channel/UCf8ZkpndeoJfdh5cO7cmBqg?embeds_referring_euri=http%3A%2F%2Flocalhost%3A3000%2F
+              - link "ridley creek featured 4/2025" [ref=f1e11] [cursor=pointer]:
+                - /url: https://www.youtube.com/watch?v=8qUTUoEzCAY
+              - button "Share" [ref=f1e13] [cursor=pointer]:
+                - generic [ref=f1e14]:
+                  - img
+                - generic [ref=f1e15]: Share
+            - button "Play" [ref=f1e18] [cursor=pointer]:
+              - img
+            - link "Watch on YouTube" [ref=f1e19] [cursor=pointer]:
+              - /url: https://www.youtube.com/watch?v=8qUTUoEzCAY&embeds_referring_euri=http%3A%2F%2Flocalhost%3A3000%2F
+              - generic [ref=f1e20]: Watch on
+              - generic [ref=f1e21]:
+                - img
+        - generic [ref=e69]: Featured Set - Mini Special
+      - generic [ref=e70]:
+        - heading "Quick Clips" [level=3] [ref=e71]
+        - generic [ref=e72]:
+          - iframe [ref=e75]:
+            - generic "YouTube Video Player" [ref=f2e3]:
+              - generic [ref=f2e5]:
+                - link "What if Texans went to the Great Wall of China?" [ref=f2e8] [cursor=pointer]:
+                  - /url: https://www.youtube.com/shorts/8A-GjL_9LPU
+                - generic [ref=f2e9]:
+                  - generic "Photo image of Michael Ridley" [ref=f2e10]
+                  - generic [ref=f2e13]: Michael Ridley
+              - button "Play" [ref=f2e16] [cursor=pointer]:
+                - img
+          - iframe [ref=e78]:
+            - generic "YouTube Video Player" [ref=f3e3]:
+              - generic [ref=f3e5]:
+                - link "Bumble date gone wrong.." [ref=f3e8] [cursor=pointer]:
+                  - /url: https://www.youtube.com/shorts/nS0WWFxKPqE
+                - generic [ref=f3e9]:
+                  - generic "Photo image of Michael Ridley" [ref=f3e10]
+                  - generic [ref=f3e13]: Michael Ridley
+              - button "Play" [ref=f3e16] [cursor=pointer]:
+                - img
+          - iframe [ref=e81]:
+            - generic "YouTube Video Player" [ref=f4e3]:
+              - generic [ref=f4e5]:
+                - link "Asian vs. Mexican ROAST BATTLE Comedy Mothership" [ref=f4e8] [cursor=pointer]:
+                  - /url: https://www.youtube.com/shorts/EmFKT2DPSxg
+                - generic [ref=f4e9]:
+                  - generic "Photo image of Michael Ridley" [ref=f4e10]
+                  - generic [ref=f4e13]: Michael Ridley
+              - button "Play" [ref=f4e16] [cursor=pointer]:
+                - img
+      - link "Watch All Clips" [ref=e83] [cursor=pointer]:
+        - /url: /standup
+        - text: Watch All Clips
+        - img [ref=e84]
+    - generic [ref=e89]:
+      - generic [ref=e90]:
+        - generic [ref=e91]: On Tour
+        - heading "CATCH ME LIVE" [level=2] [ref=e92]
+        - paragraph [ref=e93]: Upcoming shows in Austin and beyond. Get your tickets before they sell out.
+      - generic [ref=e94]:
+        - generic [ref=e95]:
+          - generic [ref=e96]:
+            - generic [ref=e97]:
+              - generic [ref=e98]: Jan
+              - generic [ref=e99]: "14"
+            - generic [ref=e100]:
+              - generic [ref=e101]: Vulcan Gas Company
+              - generic [ref=e102]: Austin, TX
+              - generic [ref=e103]: 8:00 PM
+          - link "Get Tickets" [ref=e105] [cursor=pointer]:
+            - /url: https://vulcanatx.com
+        - generic [ref=e106]:
+          - generic [ref=e107]:
+            - generic [ref=e108]:
+              - generic [ref=e109]: Jan
+              - generic [ref=e110]: "21"
+            - generic [ref=e111]:
+              - generic [ref=e112]: Cap City Comedy Club
+              - generic [ref=e113]: Austin, TX
+              - generic [ref=e114]: 7:30 PM
+          - link "Get Tickets" [ref=e116] [cursor=pointer]:
+            - /url: https://capcitycomedy.com
+        - generic [ref=e117]:
+          - generic [ref=e118]:
+            - generic [ref=e119]:
+              - generic [ref=e120]: Feb
+              - generic [ref=e121]: "4"
+            - generic [ref=e122]:
+              - generic [ref=e123]: The Velveeta Room
+              - generic [ref=e124]: Austin, TX
+              - generic [ref=e125]: 8:00 PM
+          - link "Get Tickets" [ref=e127] [cursor=pointer]:
+            - /url: https://thevelveetaroom.com
+      - link "View All Dates" [ref=e129] [cursor=pointer]:
+        - /url: /tour
+        - text: View All Dates
+        - img [ref=e130]
+    - generic [ref=e135]:
+      - generic [ref=e136]:
+        - generic [ref=e137]: The Podcasts
+        - heading "RADIO RIDLEY RADIO" [level=2] [ref=e138]
+        - paragraph [ref=e139]: Hilarious interviews, spot-on voice impressions, and entertaining stories. New episodes every Wednesday.
+      - generic [ref=e140]:
+        - generic [ref=e141]:
+          - iframe [ref=e143]:
+            - generic "YouTube Video Player" [ref=f5e3]:
+              - generic [ref=f5e5]:
+                - link "Photo image of Michael Ridley" [ref=f5e8] [cursor=pointer]:
+                  - /url: https://www.youtube.com/channel/UCf8ZkpndeoJfdh5cO7cmBqg?embeds_referring_euri=http%3A%2F%2Flocalhost%3A3000%2F
+                - link "Deep State Kurp (feat. Kurt Metzger) - Radio Ridley Radio | Ep. 87" [ref=f5e11] [cursor=pointer]:
+                  - /url: https://www.youtube.com/watch?v=LK8gAPK3PNg
+                - button "Share" [ref=f5e13] [cursor=pointer]:
+                  - generic [ref=f5e14]:
+                    - img
+                  - generic [ref=f5e15]: Share
+              - button "Play" [ref=f5e18] [cursor=pointer]:
+                - img
+              - link "Watch on YouTube" [ref=f5e19] [cursor=pointer]:
+                - /url: https://www.youtube.com/watch?v=LK8gAPK3PNg&embeds_referring_euri=http%3A%2F%2Flocalhost%3A3000%2F
+                - generic [ref=f5e20]: Watch on
+                - generic [ref=f5e21]:
+                  - img
+          - paragraph [ref=e144]: "Latest Episode: Deep State Kurp (feat. Kurt Metzger)"
+        - generic [ref=e145]:
+          - generic [ref=e146]:
+            - img "Radio Ridley Radio" [ref=e148]
+            - img "Banana Phone" [ref=e150]
+          - paragraph [ref=e151]: Join Michael Ridley and producer Taylor Gorman as they chat with comedians, actors, and other creative talents. Comedy, creativity, and candid conversations.
+          - generic [ref=e152]:
+            - generic [ref=e153]: Radio Ridley Radio - Wednesdays
+            - generic [ref=e154]: Banana Phone - Sundays
+          - generic [ref=e155]:
+            - paragraph [ref=e156]: Listen On
+            - generic [ref=e157]:
+              - link "Listen on Spotify" [ref=e158] [cursor=pointer]:
+                - /url: "#"
+                - img [ref=e160]
+                - generic [ref=e162]: Spotify
+              - link "Listen on Apple" [ref=e163] [cursor=pointer]:
+                - /url: "#"
+                - img [ref=e165]
+                - generic [ref=e167]: Apple
+              - link "Listen on YouTube" [ref=e168] [cursor=pointer]:
+                - /url: https://youtube.com/@MichaelRidleyComedy
+                - img [ref=e170]
+                - generic [ref=e172]: YouTube
+          - link "All Episodes & Clips" [ref=e173] [cursor=pointer]:
+            - /url: /podcasts
+            - text: All Episodes & Clips
+            - img [ref=e174]
+    - generic [ref=e180]:
+      - img "Ridley Radio" [ref=e183]
+      - heading "JOIN THE SWAMP" [level=2] [ref=e184]
+      - paragraph [ref=e185]: Get tour announcements, presale codes, and exclusive content. Be the first to know when new shows drop.
+      - generic [ref=e186]:
+        - generic [ref=e187]:
+          - textbox "Enter your email" [ref=e188]
+          - button "Subscribe" [ref=e189]
+        - paragraph [ref=e190]: No spam, just laughs. Unsubscribe anytime.
+  - contentinfo [ref=e191]:
+    - generic [ref=e193]:
+      - generic [ref=e194]:
+        - generic [ref=e195]:
+          - link "Ridley Radio MICHAEL RIDLEY" [ref=e196] [cursor=pointer]:
+            - /url: /
+            - img "Ridley Radio" [ref=e198]
+            - generic [ref=e199]: MICHAEL RIDLEY
+          - paragraph [ref=e200]: Stand-up comedian, podcaster, and host of Austin Roast Battle. Bringing the laughs every week.
+          - generic [ref=e201]:
+            - link "Instagram" [ref=e202] [cursor=pointer]:
+              - /url: https://instagram.com/ridleysweaty
+              - img [ref=e203]
+            - link "YouTube" [ref=e205] [cursor=pointer]:
+              - /url: https://youtube.com/@MichaelRidleyComedy
+              - img [ref=e206]
+            - link "TikTok" [ref=e208] [cursor=pointer]:
+              - /url: https://tiktok.com/@michaelridleycomedy
+              - img [ref=e209]
+            - link "Patreon" [ref=e211] [cursor=pointer]:
+              - /url: https://patreon.com/radioridleyradio
+              - img [ref=e212]
+        - generic [ref=e214]:
+          - heading "Quick Links" [level=3] [ref=e215]
+          - list [ref=e216]:
+            - listitem [ref=e217]:
+              - link "Stand-Up" [ref=e218] [cursor=pointer]:
+                - /url: /standup
+            - listitem [ref=e219]:
+              - link "Podcasts" [ref=e220] [cursor=pointer]:
+                - /url: /podcasts
+            - listitem [ref=e221]:
+              - link "Tour" [ref=e222] [cursor=pointer]:
+                - /url: /tour
+            - listitem [ref=e223]:
+              - link "About" [ref=e224] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=e225]:
+              - link "Contact" [ref=e226] [cursor=pointer]:
+                - /url: /contact
+        - generic [ref=e227]:
+          - heading "Podcasts" [level=3] [ref=e228]
+          - list [ref=e229]:
+            - listitem [ref=e230]:
+              - link "Radio Ridley Radio Every Wednesday" [ref=e231] [cursor=pointer]:
+                - /url: /podcasts
+                - text: Radio Ridley Radio
+                - generic [ref=e232]: Every Wednesday
+            - listitem [ref=e233]:
+              - link "Banana Phone Every Sunday" [ref=e234] [cursor=pointer]:
+                - /url: /podcasts
+                - text: Banana Phone
+                - generic [ref=e235]: Every Sunday
+        - generic [ref=e236]:
+          - heading "Contact" [level=3] [ref=e237]
+          - list [ref=e238]:
+            - listitem [ref=e239]:
+              - text: Booking & Inquiries
+              - link "RadioRidleyRadio@gmail.com" [ref=e240] [cursor=pointer]:
+                - /url: mailto:RadioRidleyRadio@gmail.com
+            - listitem [ref=e241]:
+              - link "Get in Touch" [ref=e242] [cursor=pointer]:
+                - /url: /contact
+                - text: Get in Touch
+                - img [ref=e243]
+      - generic [ref=e245]:
+        - paragraph [ref=e246]: © 2025 Michael Ridley. All rights reserved.
+        - generic [ref=e247]:
+          - generic [ref=e248]: Austin, Texas
+          - generic [ref=e249]: "|"
+          - generic [ref=e250]: it/him
+  - button "Open Next.js Dev Tools" [ref=e256] [cursor=pointer]:
+    - img [ref=e257]
+  - alert [ref=e260]
+```
